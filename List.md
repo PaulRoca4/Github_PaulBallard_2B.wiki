@@ -10,5 +10,10 @@ Welcome to the Github_PaulBallard_2B wiki!
 ⋅⋅4. Etc,...
 4. Chips.
 
+<details>
+<summary>WOW mira que hay aquí !!!</summary>
+<br>
+Nada.
+</details>
 
 
