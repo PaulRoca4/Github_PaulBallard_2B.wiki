@@ -26,7 +26,9 @@ Antes de morir, Vader supo que también tenía una hija, Leia Organa. Ella se ca
 <details>
 <summary>WOW mira que hay aquí !!!</summary>
 <br>
-[Aquí podras ver toda la historia de Star Wars](https://es.wikipedia.org/wiki/Star_Wars)
+Imposible nada es. Difícil, muchas cosas son.
+
+   -Yoda
 </details>
 
 
